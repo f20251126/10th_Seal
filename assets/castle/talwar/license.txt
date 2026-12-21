@@ -1,0 +1,11 @@
+Model Information:
+* title:	Talwar (Indian Sword)
+* source:	https://sketchfab.com/3d-models/talwar-indian-sword-1ca1b7e0a5d84bdb88621deee6eaf521
+* author:	kabeervasekar (https://sketchfab.com/kabeervasekar)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Talwar (Indian Sword)" (https://sketchfab.com/3d-models/talwar-indian-sword-1ca1b7e0a5d84bdb88621deee6eaf521) by kabeervasekar (https://sketchfab.com/kabeervasekar) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

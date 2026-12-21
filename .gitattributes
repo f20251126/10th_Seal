@@ -1,0 +1,16 @@
+# Keep line endings consistent between Windows and other systems
+* text=auto eol=lf
+
+# Binary files: never touch their bytes
+*.glb binary
+*.gltf -diff
+*.bin binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary

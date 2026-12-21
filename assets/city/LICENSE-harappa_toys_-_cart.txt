@@ -1,0 +1,11 @@
+Model Information:
+* title:	Harappa Toys - Cart
+* source:	https://sketchfab.com/3d-models/harappa-toys-cart-e12b0e71c8104b89b963376057f31d02
+* author:	Aplis (https://sketchfab.com/Aplis)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Harappa Toys - Cart" (https://sketchfab.com/3d-models/harappa-toys-cart-e12b0e71c8104b89b963376057f31d02) by Aplis (https://sketchfab.com/Aplis) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

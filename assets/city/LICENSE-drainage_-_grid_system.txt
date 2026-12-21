@@ -1,0 +1,11 @@
+Model Information:
+* title:	Drainage - Grid System
+* source:	https://sketchfab.com/3d-models/drainage-grid-system-00f4d84d7b044d31963a02d59e779ebd
+* author:	Aplis (https://sketchfab.com/Aplis)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Drainage - Grid System" (https://sketchfab.com/3d-models/drainage-grid-system-00f4d84d7b044d31963a02d59e779ebd) by Aplis (https://sketchfab.com/Aplis) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

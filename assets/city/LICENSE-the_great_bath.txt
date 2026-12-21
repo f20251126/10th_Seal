@@ -1,0 +1,11 @@
+Model Information:
+* title:	The Great Bath
+* source:	https://sketchfab.com/3d-models/the-great-bath-4796499b48e44d82b7286376c1d597cd
+* author:	Aplis (https://sketchfab.com/Aplis)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "The Great Bath" (https://sketchfab.com/3d-models/the-great-bath-4796499b48e44d82b7286376c1d597cd) by Aplis (https://sketchfab.com/Aplis) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

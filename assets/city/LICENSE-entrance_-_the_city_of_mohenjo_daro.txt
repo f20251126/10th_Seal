@@ -1,0 +1,11 @@
+Model Information:
+* title:	Entrance - The City of Mohenjo Daro
+* source:	https://sketchfab.com/3d-models/entrance-the-city-of-mohenjo-daro-9dc392a7f6e444e5bfb720684d6f864a
+* author:	Aplis (https://sketchfab.com/Aplis)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Entrance - The City of Mohenjo Daro" (https://sketchfab.com/3d-models/entrance-the-city-of-mohenjo-daro-9dc392a7f6e444e5bfb720684d6f864a) by Aplis (https://sketchfab.com/Aplis) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

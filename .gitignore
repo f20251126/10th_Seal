@@ -1,0 +1,27 @@
+# Godot's cache (rebuilt automatically when the project is opened)
+.godot/
+.import/
+
+# Exported builds: these go on the Releases page, not in the repository
+build/
+*.exe
+*.pck
+*.apk
+*.aab
+*.zip
+
+# Signing keys and export passwords: never commit these
+android-signing/
+*.keystore
+*.jks
+export_credentials.cfg
+
+# Android custom build folder
+android/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+__pycache__/
